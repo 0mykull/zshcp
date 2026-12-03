@@ -21,7 +21,7 @@ A lightweight and intuitive clipboard management plugin for Zsh that enhances yo
 1. Clone this repository into your Oh My Zsh custom plugins directory:
 
    ```bash
-   git clone https://github.com/michaelsousajr/zshcp ${ZSH_CUSTOM:-~/.oh-my-zsh/custom}/plugins/zshcp
+   git clone https://github.com/0mykull/zshcp ${ZSH_CUSTOM:-~/.oh-my-zsh/custom}/plugins/zshcp
    ```
 
 2. Add the plugin to your `.zshrc`:
